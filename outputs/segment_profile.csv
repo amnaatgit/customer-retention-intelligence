@@ -1,0 +1,5 @@
+Cluster,Recency,Frequency,Monetary,Size,ChurnRate,Segment
+0,63.2,1.5,388.7,2634,39.1419893697798,Vulnerable New
+1,10.2,5.2,5680.3,1745,12.893982808022923,Champions
+2,47.9,4.0,1923.7,1473,33.129667345553294,At-Risk High-Value
+3,20.5,1.5,1919.9,1191,10.495382031905962,Steady Low-Value
